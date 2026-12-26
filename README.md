@@ -42,8 +42,8 @@ Currently open to full-time roles, contracts, freelance projects and consulting.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dhayveed&show_icons=true&hide_border=true&bg_color=000000&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=dhayveed&hide_border=true&background=000000&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+  <img width="49%" src="https://raw.githubusercontent.com/dhayveed/dhayveed/output/stats.svg" alt="GitHub statistics" />
+  <img width="49%" src="https://raw.githubusercontent.com/dhayveed/dhayveed/output/streak.svg" alt="GitHub contribution streak" />
 </div>
 
 ## 🐍 Contributions
