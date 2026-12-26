@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="320" height="240" viewBox="0 0 320 240">
+
+  <defs>
+    <style>
+      .code {
+        animation: code 4s infinite;
+      }
+
+      .steam {
+        animation: steam 3s ease-out infinite;
+      }
+
+      .light {
+        animation: light 3s ease-in-out infinite;
+      }
+
+      @keyframes code {
+        0%, 100% { opacity: .3; }
+        50% { opacity: 1; }
+      }
+
+      @keyframes steam {
+        0% { transform: translateY(0); opacity: 0; }
+        30% { opacity: .6; }
+        100% { transform: translateY(-14px); opacity: 0; }
+      }
+
+      @keyframes light {
+        0%, 100% { opacity: .3; }
+        50% { opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .code, .steam, .light {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Ambient lighting -->
+  <ellipse cx="160" cy="215" rx="135" ry="12"
+           fill="#071426" opacity=".5"/>
+
+  <g shape-rendering="crispEdges">
+
+    <!-- Desk legs -->
+    <rect x="35" y="175" width="9" height="45" fill="#172338"/>
+    <rect x="276" y="175" width="9" height="45" fill="#172338"/>
+
+    <!-- Desk -->
+    <rect x="20" y="165" width="280" height="10" fill="#26354A"/>
+    <rect x="20" y="165" width="280" height="3" fill="#475569"/>
+
+    <!-- Main monitor -->
+    <rect x="38" y="46" width="142" height="92" fill="#26354A"/>
+    <rect x="43" y="51" width="132" height="79" fill="#050A12"/>
+    <rect x="100" y="138" width="16" height="22" fill="#26354A"/>
+    <rect x="82" y="160" width="52" height="5" fill="#334155"/>
+
+    <!-- Editor sidebar -->
+    <rect x="43" y="51" width="23" height="79" fill="#0D1629"/>
+    <rect x="48" y="59" width="12" height="3" fill="#64748B"/>
+    <rect x="48" y="67" width="9" height="3" fill="#334155"/>
+    <rect x="48" y="75" width="12" height="3" fill="#334155"/>
+    <rect x="48" y="83" width="8" height="3" fill="#334155"/>
+
+    <!-- Animated code -->
+    <g class="code">
+      <rect x="74" y="62" width="23" height="3" fill="#60A5FA"/>
+      <rect x="101" y="62" width="37" height="3" fill="#94A3B8"/>
+      <rect x="82" y="71" width="55" height="3" fill="#818CF8"/>
+      <rect x="82" y="80" width="24" height="3" fill="#34D399"/>
+      <rect x="110" y="80" width="44" height="3" fill="#94A3B8"/>
+    </g>
+
+    <g class="code" style="animation-delay:1.5s">
+      <rect x="82" y="89" width="42" height="3" fill="#60A5FA"/>
+      <rect x="90" y="98" width="60" height="3" fill="#94A3B8"/>
+      <rect x="90" y="107" width="34" height="3" fill="#34D399"/>
+      <rect x="74" y="116" width="12" height="3" fill="#818CF8"/>
+    </g>
+
+    <!-- Secondary monitor -->
+    <rect x="188" y="64" width="91" height="74" fill="#26354A"/>
+    <rect x="193" y="69" width="81" height="61" fill="#050A12"/>
+    <rect x="227" y="138" width="12" height="22" fill="#26354A"/>
+    <rect x="212" y="160" width="42" height="5" fill="#334155"/>
+
+    <!-- Terminal -->
+    <rect x="199" y="77" width="5" height="3" fill="#34D399"/>
+    <rect x="208" y="77" width="44" height="3" fill="#64748B"/>
+    <rect x="199" y="87" width="55" height="3" fill="#60A5FA"/>
+    <rect x="199" y="97" width="36" height="3" fill="#64748B"/>
+    <rect x="199" y="107" width="5" height="3" fill="#34D399"/>
+    <rect class="light" x="208" y="107" width="7" height="3"
+          fill="#E2E8F0"/>
+
+    <!-- Monitor indicator lights -->
+    <rect class="light" x="166" y="133" width="4" height="2"
+          fill="#60A5FA"/>
+    <rect class="light" x="267" y="133" width="4" height="2"
+          fill="#34D399"/>
+
+    <!-- Keyboard -->
+    <rect x="100" y="153" width="76" height="12" fill="#475569"/>
+    <rect x="104" y="156" width="68" height="5" fill="#0D1629"/>
+
+    <g fill="#64748B">
+      <rect x="108" y="157" width="6" height="3"/>
+      <rect x="118" y="157" width="6" height="3"/>
+      <rect x="128" y="157" width="6" height="3"/>
+      <rect x="138" y="157" width="6" height="3"/>
+      <rect x="148" y="157" width="6" height="3"/>
+      <rect x="158" y="157" width="10" height="3"/>
+    </g>
+
+    <!-- Mouse -->
+    <rect x="185" y="153" width="12" height="12" fill="#475569"/>
+    <rect x="190" y="155" width="2" height="4" fill="#60A5FA"/>
+
+    <!-- Coffee mug -->
+    <rect x="57" y="145" width="17" height="20" fill="#CBD5E1"/>
+    <rect x="74" y="149" width="7" height="11" fill="#94A3B8"/>
+    <rect x="74" y="152" width="4" height="5" fill="#0D1629"/>
+    <rect x="60" y="145" width="11" height="3" fill="#604533"/>
+
+    <!-- Animated steam -->
+    <g fill="#94A3B8">
+      <rect class="steam" x="62" y="135" width="2" height="7"/>
+      <rect class="steam" x="68" y="137" width="2" height="6"
+            style="animation-delay:1.4s"/>
+    </g>
+
+    <!-- Plant pot -->
+    <rect x="281" y="149" width="16" height="16" fill="#64748B"/>
+    <rect x="279" y="147" width="20" height="4" fill="#94A3B8"/>
+
+    <!-- Plant leaves -->
+    <rect x="288" y="125" width="3" height="22" fill="#166534"/>
+    <rect x="280" y="130" width="8" height="6" fill="#22C55E"/>
+    <rect x="291" y="122" width="8" height="6" fill="#4ADE80"/>
+    <rect x="291" y="136" width="7" height="5" fill="#15803D"/>
+
+  </g>
+</svg>
